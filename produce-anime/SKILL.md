@@ -1,6 +1,6 @@
 ---
 name: produce-anime
-description: This skill should be used when the user wants to create a complete short drama series — generating the script, character designs, scene designs, prop designs, 9-grid storyboards, and storyboard configurations for 25 episodes (30s each, split into two 15s parts). Media generation is handled separately via MiniMax API. Keywords: short drama, film, script, storyboard, character design, MiniMax.
+description: "This skill should be used when the user wants to create a complete short drama series — generating the script, character designs, scene designs, prop designs, 9-grid storyboards, and storyboard configurations for 25 episodes (30s each, split into two 15s parts). Media generation is handled separately via MiniMax API. Keywords: short drama, film, script, storyboard, character design, MiniMax."
 ---
 
 # Short Drama Production Skill (Produce Anime)
