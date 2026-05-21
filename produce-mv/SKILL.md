@@ -1,6 +1,6 @@
 ---
 name: produce-mv
-description: This skill should be used when the user wants to create a music video (MV) — generating complete MV storyboards, storyboard configurations, and MiniMax video generation tasks from song lyrics or existing MV scripts. Supports importing user-provided character/scene reference images from specified folders. Keywords: MV, music video, lyrics, storyboard, video generation, MiniMax, music sync.
+description: "This skill should be used when the user wants to create a music video (MV) — generating complete MV storyboards, storyboard configurations, and MiniMax video generation tasks from song lyrics or existing MV scripts. Supports importing user-provided character/scene reference images from specified folders. Keywords: MV, music video, lyrics, storyboard, video generation, MiniMax, music sync."
 ---
 
 # MV Production Skill (Produce MV)
