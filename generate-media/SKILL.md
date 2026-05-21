@@ -1,6 +1,6 @@
 ---
 name: generate-media
-description: This skill should be used when the user wants to generate images and videos for a short drama project — creating character reference images, scene 4-grid images, prop 3-view images, and 9-grid storyboard images, plus final videos via MiniMax API. Reads from an existing project directory produced by produce-anime. Keywords: image generation, video generation, MiniMax, Hailuo, storyboard images, character reference images, media generation, visual style.
+description: "This skill should be used when the user wants to generate images and videos for a short drama project — creating character reference images, scene 4-grid images, prop 3-view images, and 9-grid storyboard images, plus final videos via MiniMax API. Reads from an existing project directory produced by produce-anime. Keywords: image generation, video generation, MiniMax, Hailuo, storyboard images, character reference images, media generation, visual style."
 ---
 
 # Short Drama Media Generation Skill (Generate Media)

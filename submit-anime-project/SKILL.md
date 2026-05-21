@@ -1,6 +1,6 @@
 ---
 name: submit-anime-project
-description: This skill should be used when the user wants to batch-submit all video generation tasks for a completed short drama project to the MiniMax Video API — reading storyboard configs, submitting tasks, polling for completion, and downloading videos. Keywords: submit, video generation, MiniMax, Hailuo, batch submission, async.
+description: "This skill should be used when the user wants to batch-submit all video generation tasks for a completed short drama project to the MiniMax Video API — reading storyboard configs, submitting tasks, polling for completion, and downloading videos. Keywords: submit, video generation, MiniMax, Hailuo, batch submission, async."
 ---
 
 # Submit Short Drama Project (MiniMax)
