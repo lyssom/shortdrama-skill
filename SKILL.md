@@ -1,5 +1,5 @@
 ---
-name: shortdrama
+name: shortdrama-skill
 description: This skill should be used when the user wants to create a complete short drama project end-to-end — from script to final video files. Orchestrates produce-anime, generate-media, and submit-anime-project as a unified pipeline. Keywords: short drama, end-to-end, full pipeline, MiniMax, Hailuo.
 ---
 
